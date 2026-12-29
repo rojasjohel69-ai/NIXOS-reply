@@ -1,0 +1,65 @@
+# KDE Global Shortcuts (kglobalshortcutsrc)
+
+Source: ~/.config/kglobalshortcutsrc
+
+## App launchers (custom)
+- Meta+Shift+A        -> Alacritty
+- Meta+B              -> Brave Browser
+- Meta+C              -> Brave app (cadlkienfkclaiaibeoongdcgmdikeeg)
+- Meta+Shift+G        -> Brave app (gdfaincndogidkdcdkhapmbffkckdkhn)
+- Meta+Shift+T        -> btop
+- Meta+K              -> Kitty
+- Meta+Shift+K        -> Konsole
+- Meta+Space          -> System Monitor (applications view)
+- Meta+Shift+M        -> System Monitor (processes)
+- Meta+Shift+P / Tools -> System Settings
+- Ctrl+Y              -> Yazi
+
+## Session / system
+- Meta+L / Screensaver -> Lock session
+- Ctrl+Alt+Del         -> Log out screen
+- Meta+Shift+Esc       -> Disable active input capture
+- Power/media keys     -> Volume up/down/mute, mic mute (Mic Mute / Meta+Volume Mute),
+                          brightness up/down, play/pause/next/prev, sleep/power
+
+## Window / desktop (KWin)
+- Alt+Tab / Meta+Tab           -> Switch windows (Shift = reverse)
+- Alt+` / Meta+`               -> Switch windows of current app
+- Alt+F4                       -> Close window
+- Alt+F3                       -> Window operations menu
+- Meta+W                       -> Overview
+- Meta+G                       -> Grid view
+- Meta+T                       -> Toggle tile editor
+- Meta+D                       -> Peek desktop
+- Meta+PgUp / Meta+PgDown      -> Maximize / Minimize window
+- Meta+Backspace               -> Restore window
+- Meta+1..3 (+ Ctrl+F1..F4)    -> Switch to desktop 1-4
+- Meta+Left/Right              -> Switch desktop left/right
+- Meta+Shift+Left/Right        -> Move window to previous/next screen
+- Meta+Ctrl+Shift+Arrows       -> Move window to adjacent desktop
+- Meta+Ctrl+Esc / Meta+Shift+Q -> Kill window
+- Meta++ / Meta+-              -> Zoom in/out
+
+## Tiling scripts (active bindings present)
+Krohnkite:
+- Meta+H/J/L              -> Focus left/down/right
+- Meta+Shift+H/J/L        -> Move window left/down/right
+- Meta+Ctrl+H/J/K/L       -> Resize (shrink/grow width/height)
+- Meta+Return             -> Set master
+- Meta+R / Meta+Shift+R   -> Rotate / Rotate part
+- Meta+F / Meta+Shift+F   -> Toggle float / Toggle float all
+- Meta+M                  -> Monocle layout
+- Meta+\ / Meta+|         -> Next / previous layout
+- Meta+I / Meta+D         -> Increase / decrease
+
+Polonium:
+- Meta+H/J/L              -> Activate left/below/right
+- Meta+Shift+H/J/L        -> Place window left/below/right
+- Meta+Ctrl+H/J/K/L       -> Resize tile
+- Meta+Shift+Space        -> Toggle tiling on active window
+- Meta+\ / Meta+|         -> Toggle settings menu / Cycle engine
+
+## Notes
+- Several keys are assigned in multiple places (e.g. Meta+L lock vs tiling focus-right,
+  Meta+D peek vs Krohnkite decrease, Meta+T tile editor vs Krohnkite tile layout).
+  Effective behavior depends on which component/script takes precedence in the Plasma setup.
